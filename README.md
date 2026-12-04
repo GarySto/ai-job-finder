@@ -96,3 +96,7 @@ Made by [Gary Stow](https://garystow.co.uk).
 Want to use the prompts commercially, for example in a paid course or an outplacement service? [Get in touch](https://garystow.co.uk/contact/).
 
 If it helps you land something, I'd love to hear about it on [LinkedIn](https://linkedin.com/in/garystow).
+
+## Support
+
+If the AI Job Finder helped you land an interview or a new job, you can say thanks and help keep it free at **[ko-fi.com/garystow](https://ko-fi.com/garystow)**.
